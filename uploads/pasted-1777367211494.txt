@@ -1,0 +1,221 @@
+Site Internet Académie Festin
+BRIEF CRÉATIF - avril 2026 
+
+
+Informations principales du site internet
+
+Type : organisme de formation certifié Qualiopi
+Positionnement : formation professionnelle + insertion + transformation des pratiques dans le secteur de la restauration
+
+Le site doit transmettre :
+✔ crédibilité Qualiopi
+✔ impact social concret
+ ✔ pédagogie accessible
+ ✔ expertise terrain
+ ✔ utilité pour professionnels ET publics éloignés de l’emploi
+
+Objectifs principaux
+Le site doit permettre :
+Comprendre rapidement ce qu’est Académie Festin
+Identifier la formation adaptée selon son profil
+Rassurer financeurs / partenaires / prescripteurs
+Faciliter la prise de contact
+Répondre aux exigences Qualiopi
+
+Inspirations visuelles : 
+Site internet intéressants d’Organisme de formation : Fertiles - Lica -  Institut des futurs souhaitables
+Direction graphique recommandée :
+sobre éditorial
+humain 
+accessible
+institutionnel sans rigidité
+engagé sans militantisme visuel
+
+Mots-clés visuels :
+formation
+transmission
+inclusion
+restauration
+terrain
+collectif
+
+En résumé l’Académie Festin c’est……
+formation professionnelle restauration*
+ insertion
+ égalité d’accès à l’emploi
+ pédagogie active
+ organisme certifié Qualiopi
+
+
+---------------------------------
+
+Arborescence du site internet 
+
+Niveau
+Rubrique
+Sous-rubrique
+Contenu principal
+1
+Accueil
+—
+Présentation courte OF, publics accompagnés, types de formations, points forts pédagogiques, accès rapide formations, certificat Qualiopi, indicateurs qualité, contact rapide
+1
+Formations
+Vue d’ensemble
+Présentation des parcours par public
+2
+
+
+Professionnels de la restauration
+Accès aux formations VSS + Management juste
+3
+
+
+Formation VSS
+Objectifs, programme, durée, modalités, prérequis, évaluation, accès, délais, tarifs, handicap
+3
+
+
+Formation Management juste
+Objectifs, programme, durée, modalités, prérequis, évaluation, accès, délais, tarifs, handicap
+2
+
+
+Publics éloignés de l’emploi
+Accès aux formations insertion
+3
+
+
+Femmes éloignées de l’emploi
+Objectifs, programme, durée, modalités, prérequis, évaluation, accès, délais, tarifs, handicap
+3
+
+
+Réfugiés primo-arrivants
+Objectifs, programme, durée, modalités, prérequis, évaluation, accès, délais, tarifs, handicap
+1
+Qui sommes-nous ? 
+—
+Présentation Académie Festin, vision pédagogique, expertise, engagements qualité, certificat Qualiopi PDF, recueil satisfaction stagiaires
+1
+Notre lieu
+(page future ne pas créer pour l’instant
+Présentation espace, ancrage territorial, photos, accessibilité, partenaires locaux
+1
+Contactez-nous ! 
+—
+Téléphone, email, formulaire, adresse, référent pédagogique, référent handicap
+
+
+
+Zone
+Élément
+Contenu
+Footer
+Logo Qualiopi
+Visible sur tout le site
+Footer
+Certificat Qualiopi
+Téléchargement PDF
+Footer
+CGV
+Téléchargement
+Footer
+NDA
+Mention réglementaire obligatoire
+Footer
+Mentions légales
+Hébergeur, SIREN, responsable publication
+Footer
+Politique RGPD
+Si formulaire contact
+
+
+---------------------------------
+
+Description détaillée des pages 
+
+
+0. PAGE ACCUEIL #page0
+
+Objectif de la page d’accueil : comprendre l’Académie Festin en 10 secondes 
+Contenu 
+présentation courte de l’organisme
+publics accompagnés
+types de formations
+ accès rapide aux formations (liens cliclables)
+logo Qualiopi
+ indicateurs qualité (ex : satisfaction) 
+Structure UX 
+Hero message clair :
+>Se former, évoluer, accéder à l’emploi dans les métiers de la restauration
+Puis sections :
+Académie Festin en 3 lignes
+ Nos publics
+ Nos formations
+ Notre pédagogie
+ Qualité / Qualiopi
+ Indicateurs résultats
+ Contact rapide
+
+2. PAGE  Qui sommes nous ? 
+Objectif de la page : installer de la confiance  + crédibilité 
+Texte descriptif de l’OF  
+présentation Académie Festin
+vision pédagogique
+expertise restauration
+publics accompagnés
+certificat Qualiopi (PDF téléchargeable)
+engagement qualité
+
+Section “ils nous ont fait confiance” avec les mêmes logos que la plaquette formation Académie Festin (Accor, the small group, les bords de mer, les grandes tables) 
+
+1.FORMATIONS PAR PUBLIC 
+Entrée par profil directement via le menu déroulant 
+Chacune des formations = page dédiée 
+
+Pour les professionnels de la restauration   
+Prévention VSS
+Management Juste  
+Pour publics éloignés de l’emploi
+Femmes éloignées de l’emploi #page4
+Public réfugiés primo arrivant #page5
+
+Chacune des formations va avoir la même présentation, prévoir la place pour les éléments suivants (éléments à venir + à reprendre du site Estello)
+Pour chaque formation, vérifier :
+Objectifs pédagogiques
+Programme détaillé de la formation 
+ Durée formation 
+Modalités (présentiel / distanciel / mixte)
+Public visé
+Prérequis
+Modalités d’évaluation
+Modalités pédagogiques
+Moyens techniques
+Modalités d’accès
+Délais d’accès
+Tarifs / financement 
+Contact inscription
+Accessibilité handicap mentionnée
+
+
+4.PAGE 4 - Notre lieu 
+Objectif : montrer l’ancrage territorial et le développement du projet de l’Académie Festin 
+[page pour le futur]
+
+5. PAGE 5 Contactez nous !
+Cette page doit contenir : (reprendre les mêmes informations que estello formation)
+email
+téléphone
+adresse
+formulaire contact
+référent pédagogique
+référent handicap
+
+
+6. BANDEAU 
+Logo Qualiopi en bas à gauche de la page 
+CGV à télécharger 
+Lien certificat Qualiopi 
+
+
